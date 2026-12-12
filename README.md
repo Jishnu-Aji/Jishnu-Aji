@@ -1,5 +1,7 @@
-# 💫 About Me:
-I am currently working on projects related to software development and computer engineering.<br>I am interested in collaborating on practical, real-world technology projects.<br>I am seeking to improve my development skills and build impactful applications.<br>I am currently learning programming, system design fundamentals, and modern technologies.<br>Feel free to ask me about coding, technology ideas, and project development.<br>I prefer a hands-on approach to learning by building real projects rather than focusing only on theory.
+#  About Me:
+<p align="center">
+  <img src="./about-me.svg" alt="Jishnu Aji — About Me" width="100%" />
+</p>
 
 
 ## 🌐 Socials:
