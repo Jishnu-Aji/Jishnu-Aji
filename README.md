@@ -1,23 +1,85 @@
-#  About Me:
 <p align="center">
   <img src="./about-me.svg" alt="Jishnu Aji — About Me" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Cybersecurity+Enthusiast;Full-Stack+Developer+%7C+AI+%26+Data+Explorer;Building+Clean+Systems+with+C%2C+Java%2C+Python+%26+Next.js" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jishnu-aji-385181324/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jishnumaster16@gmail.com) 
+<p align="center">
+  <img src="./divider.svg" alt="" width="100%" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Jishnu-Aji&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Jishnu-Aji&theme=shadow_red&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jishnu-Aji&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<h2 align="center">Socials</h2>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Jishnu-Aji&limit=5&theme=shadow_red&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/jishnu-aji-385181324/">
+    <img src="https://img.shields.io/badge/LinkedIn-0b0712?style=for-the-badge&logo=linkedin&logoColor=a855f7" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jishnumaster16@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0b0712?style=for-the-badge&logo=gmail&logoColor=ef4444" alt="Email" />
+  </a>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=Jishnu-Aji&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="./divider.svg" alt="" width="100%" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-0b0712?style=for-the-badge&logo=c&logoColor=a855f7" alt="C" />
+  <img src="https://img.shields.io/badge/CSS3-0b0712?style=for-the-badge&logo=css3&logoColor=ef4444" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0b0712?style=for-the-badge&logo=javascript&logoColor=c084fc" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-0b0712?style=for-the-badge&logo=openjdk&logoColor=ef4444" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-0b0712?style=for-the-badge&logo=html5&logoColor=a855f7" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Python-0b0712?style=for-the-badge&logo=python&logoColor=ef4444" alt="Python" />
+  <img src="https://img.shields.io/badge/Vercel-0b0712?style=for-the-badge&logo=vercel&logoColor=c084fc" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Netlify-0b0712?style=for-the-badge&logo=netlify&logoColor=ef4444" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Next.js-0b0712?style=for-the-badge&logo=next.js&logoColor=a855f7" alt="Next.js" />
+  <img src="https://img.shields.io/badge/NPM-0b0712?style=for-the-badge&logo=npm&logoColor=ef4444" alt="NPM" />
+  <img src="https://img.shields.io/badge/React-0b0712?style=for-the-badge&logo=react&logoColor=c084fc" alt="React" />
+  <img src="https://img.shields.io/badge/TailwindCSS-0b0712?style=for-the-badge&logo=tailwind-css&logoColor=ef4444" alt="TailwindCSS" />
+  <img src="https://img.shields.io/badge/Three.js-0b0712?style=for-the-badge&logo=three.js&logoColor=a855f7" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Firebase-0b0712?style=for-the-badge&logo=firebase&logoColor=ef4444" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MySQL-0b0712?style=for-the-badge&logo=mysql&logoColor=c084fc" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-0b0712?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=a855f7" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/Canva-0b0712?style=for-the-badge&logo=Canva&logoColor=ef4444" alt="Canva" />
+  <img src="https://img.shields.io/badge/Figma-0b0712?style=for-the-badge&logo=figma&logoColor=c084fc" alt="Figma" />
+  <img src="https://img.shields.io/badge/PyTorch-0b0712?style=for-the-badge&logo=PyTorch&logoColor=ef4444" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Pandas-0b0712?style=for-the-badge&logo=pandas&logoColor=a855f7" alt="Pandas" />
+  <img src="https://img.shields.io/badge/GitHub-0b0712?style=for-the-badge&logo=github&logoColor=c084fc" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Git-0b0712?style=for-the-badge&logo=git&logoColor=ef4444" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-0b0712?style=for-the-badge&logo=docker&logoColor=a855f7" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-0b0712?style=for-the-badge&logo=kubernetes&logoColor=ef4444" alt="Kubernetes" />
+</p>
+
+<p align="center">
+  <img src="./divider.svg" alt="" width="100%" />
+</p>
+
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Jishnu-Aji&bg_color=06040a&title_color=a855f7&text_color=e9d5ff&icon_color=ef4444&border_color=2e1747&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=Jishnu-Aji&background=06040a&border=2e1747&stroke=2e1747&ring=9333ea&fire=ef4444&currStreakNum=ffffff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=c084fc&dates=9ca3af&hide_border=false" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jishnu-Aji&bg_color=06040a&title_color=a855f7&text_color=e9d5ff&icon_color=ef4444&border_color=2e1747&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+</p>
+
+<h3 align="center">Top Contributed Repo</h3>
+
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=Jishnu-Aji&limit=5&bg_color=06040a&title_color=a855f7&text_color=e9d5ff&icon_color=ef4444&border_color=2e1747&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
+</p>
+
+<p align="center">
+  <img src="./divider.svg" alt="" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://visitcount.itsvg.in">
+    <img src="https://komarev.com/ghpvc/?username=Jishnu-Aji&style=for-the-badge&color=7c3aed&labelColor=0b0712" alt="Profile Views" />
+  </a>
+</p>
